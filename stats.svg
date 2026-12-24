@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Ayo Richard ABE [gODtECH]&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 8, Total Commits  : 3065, Total PRs: 382, Total Issues: 315, Contributed to (last year): 13</desc>
+        <desc id="descId">Total Stars Earned: 8, Total Commits  : 3067, Total PRs: 382, Total Issues: 315, Contributed to (last year): 13</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 81.19849547861915;
+        stroke-dashoffset: 81.19156144194869;
       }
     }
   
